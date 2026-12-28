@@ -1,5 +1,7 @@
 # B2B & Compliance Intelligence MCP Suite (5 Live Zero-API-Key Apify Actors)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aiyoto-myth-b2b-compliance-mcp-suite-dd9114c7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aiyoto-myth-b2b-compliance-mcp-suite-dd9114c7)
+
 A developer-first open-source MCP configuration kit and lightweight zero-dependency Python client for **5 live, public, zero-API-key B2B, compliance, security, and AI-readiness Apify Actors** published under `aiyoto-mythos`.
 
 Every Actor runs pure HTTP at `256 MB` memory against authoritative public registries and live network endpoints—no headless browser overhead, no third-party SaaS API keys, strict SSRF protection on web probes, and deterministic Pay-Per-Event (PPE) billing.
