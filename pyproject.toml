@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "b2b-compliance-mcp-suite"
+version = "0.1.0"
+description = "Lightweight Python client, MCP configs, and examples for 5 live zero-API-key B2B, compliance, security, and AI-readiness Apify Actors."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "aiyoto-myth"}]
+keywords = ["mcp", "model-context-protocol", "apify", "sec-edgar", "cve", "ofac", "llms-txt", "b2b"]
+dependencies = []
+
+[project.optional-dependencies]
+apify = ["apify-client>=1.8.0"]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+include = ["b2b_mcp_suite*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

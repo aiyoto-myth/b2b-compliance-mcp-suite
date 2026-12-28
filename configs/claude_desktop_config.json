@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "b2b-compliance-mcp-suite": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.apify.com/?actors=aiyoto-mythos/b2b-email-phone-verifier,aiyoto-mythos/b2b-sec-edgar-filings-intel,aiyoto-mythos/b2b-cve-epss-kev-vuln-intel,aiyoto-mythos/b2b-sanctions-watchlist-screener,aiyoto-mythos/b2b-llms-txt-ai-readiness-auditor",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_TOKEN"
+      ]
+    }
+  }
+}

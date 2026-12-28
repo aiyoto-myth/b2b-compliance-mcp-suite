@@ -1,0 +1,4 @@
+# Core client (b2b_mcp_suite) uses Python stdlib only.
+# Optional official Apify SDK for direct apify-client examples:
+apify-client>=1.8.0
+pytest>=8.0.0
